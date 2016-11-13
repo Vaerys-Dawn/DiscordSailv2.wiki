@@ -81,4 +81,16 @@ The #\ifRole# Tag allows you to have a specific response based on the roles
 the person executing the command has.
 ### How to use \#ifRole#{}
 ```
+The tag #ifRole# is pretty much the same as and other type of "if" code you need  
+to say what you want the role name to contain and the true and false outputs of  
+the command, here is an example:  
+"$NewCC IfRole #ifRole#{Admin;;Hello Admin;; Hello World}"
+this sets it up so that based on weather or not a user has a role with admin in  
+the name it will respond with either "Hello Admin" if they do and "Hello World"  
+if they don't.
 ```
+Notes:
+* Don't try to nest #ifRole# tags or any other tags that use `{}` as it will  
+just print an error.
+* The role name portion of the tag can doesn't need to be the full role name  
+to get the true response, it can just be a portion of it and isn't case sensitive
