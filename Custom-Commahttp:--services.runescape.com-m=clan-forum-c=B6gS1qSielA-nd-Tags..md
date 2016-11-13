@@ -9,11 +9,15 @@ a different output.
 
 * **\#args#**
 When you create a custom command with \#args# wherever the tag is is replaced with  
-anything written after the custom command name upon executing.
+anything written after the custom command name upon executing.  
 
-How to use **\#args#**  
+### How to use \#args#  
+```
 when creating a custom command simply put #args# where you would like text to be replaced  
 as an example here is how we create a simple echo command:  
-`$NewCC Echo #args#`  
+"$NewCC Echo #args#"  
 This command when run will now echo anything you put after the command name  
-i.e. `$$Echo Hello World` Will respond with `Hello World`.
+i.e. "$$Echo Hello World" Will respond with "Hello World".
+
+Note: $$Echo is auto-generated for you on all guilds that S.A.I.L is on.
+```
