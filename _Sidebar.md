@@ -1,4 +1,4 @@
-## Tags
+## Contents
 ### [Custom Command Guide](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 Sublinks  
 [#args#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#args)  
