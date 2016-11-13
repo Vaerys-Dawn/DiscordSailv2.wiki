@@ -60,7 +60,7 @@ Notes:
 out \#ERROR# in place of the tag when you execute the command.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
-## \#random#{[Rand1];;[Rand2];;[Rand3]}
+## \#random#{[Rand1];;[Rand2];;[Rand3]...}
 This tag allows for a purely random output based on what you input when creating the  
 command. you can put as many options as you like as long as you don't go over the char  
 limit.
@@ -76,3 +76,9 @@ Notes:
 just print an error.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
+## \#ifRole#{[Role Name];;[Response True];;[Response False]}
+The #\ifRole# Tag allows you to have a specific response based on the roles  
+the person executing the command has.
+### How to use \#ifRole#{}
+```
+```
