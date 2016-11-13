@@ -1,11 +1,10 @@
-# Custom Command Guide.
 ### Everything you need to know about S.A.I.L's Custom Command Feature.
 
 S.A.I.L's Custom command system is basically a programming language in its own right.  
 you input some text and if you use tags you can tell S.A.I.L to run some code to get  
 a different output.
 
-## Creating a Custom command.
+# Creating a Custom command.
 You can create a custom command using S.A.I.L by running the following command:  
 `$NewCC [Command Name] [Contents]`  
 Each user gets a certain amount of Custom command slots based on their position  
@@ -19,7 +18,7 @@ Administrator Perms +100
 when you run out of slots you will be unable to create any more custom commands.  
 
 
-## Tags and how to use them.
+# Tags and how to use them.
 Custom commands tags are basically code. they allow you to create messages based  
 on variables and other things.
 
@@ -29,7 +28,7 @@ any text placed after the command name upon execution.
 
 ### How to use \#args#  
 ```
-when creating a custom command simply put #args# where you would like text to be  
+When creating a custom command simply put #args# where you would like text to be  
 replaced as an example here is how we create a simple echo command:  
 "$NewCC Echo #args#"  
 This command when run will now echo anything you put after the command name.  
@@ -43,13 +42,13 @@ to 250 chars each.
 
 
 ## **\#args!#{[Position]}**
-much like \#args# this tag will grab text that was placed after the command name  
+Much like \#args# this tag will grab text that was placed after the command name  
 however unlike \#args# \#args!# will grab a specific word from the position specified  
 when creating the custom command.
 
-### How to use \#args!#{[Position]}
+### How to use \#args!#{}
 ```
-when creating a custom command simply place #args!#{[Position]} where you like  
+When creating a custom command simply place #args!#{[Position]} where you like  
 one thing to note is that [Position] should be replaced with a number. here is  
 how you would go about creating a custom command using #args!#:  
 "$NewCC Args! #args!#{2}"
@@ -59,3 +58,18 @@ This command will now print out the word that is placed second when executing it
 Notes:
 * If you use anything other than a number when using this tag it will print  
 out \#ERROR# in place of the tag when you execute the command.
+
+## \#random#{[Rand1];;[Rand2];;[Rand3]}
+This tag allows for a purely random output based on what you input when creating the  
+command. you can put as many options as you like as long as you don't go over the char  
+limit.
+### How to use \#random#{}
+```
+Creating a custom command using #random# is fairly simple here is an example:  
+"$NewCC random #random#{Hello;;World}"
+This command will then choose at random the output:
+"$$random" will respond with either "Hello" or "World" at random.
+```
+Notes:
+* Don't try to nest #random# tags or any other tags that use `{}` as it will  
+just print an error.
