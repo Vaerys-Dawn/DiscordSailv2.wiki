@@ -77,7 +77,7 @@ just print an error.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 ## \#ifRole#{[Role Name];;[Response True];;[Response False]}
-The #\ifRole# Tag allows you to have a specific response based on the roles  
+The \#ifRole# Tag allows you to have a specific response based on the roles  
 the person executing the command has.
 ### How to use \#ifRole#{}
 ```
@@ -94,3 +94,5 @@ Notes:
 just print an error.
 * The role name portion of the tag can doesn't need to be the full role name  
 to get the true response, it can just be a portion of it and isn't case sensitive
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
