@@ -1,6 +1,6 @@
 ## Contents
 ### [Custom Command Guide](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
-### Sublinks  
+### Subtopics  
 [Creating a Custom Command](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#creating-a-custom-command)  
 
 **Tags**  
