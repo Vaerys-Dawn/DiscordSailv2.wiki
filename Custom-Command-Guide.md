@@ -17,7 +17,7 @@ Administrator Perms +100
 ```  
 when you run out of slots you will be unable to create any more custom commands.  
 
-
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Tags and how to use them.
 Custom commands tags are basically code. they allow you to create messages based  
 on variables and other things.
@@ -40,7 +40,7 @@ Notes:
 for instance if you have 2 instances of #args# then each instance will be limited  
 to 250 chars each.
 
-
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 ## **\#args!#{[Position]}**
 Much like \#args# this tag will grab text that was placed after the command name  
 however unlike \#args# \#args!# will grab a specific word from the position specified  
@@ -59,6 +59,7 @@ Notes:
 * If you use anything other than a number when using this tag it will print  
 out \#ERROR# in place of the tag when you execute the command.
 
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 ## \#random#{[Rand1];;[Rand2];;[Rand3]}
 This tag allows for a purely random output based on what you input when creating the  
 command. you can put as many options as you like as long as you don't go over the char  
@@ -73,3 +74,5 @@ This command will then choose at random the output:
 Notes:
 * Don't try to nest #random# tags or any other tags that use `{}` as it will  
 just print an error.
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
