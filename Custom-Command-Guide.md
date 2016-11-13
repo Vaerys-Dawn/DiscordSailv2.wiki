@@ -1,23 +1,61 @@
-# Custom Command Tags.
+# Custom Command Guide.
 ### Everything you need to know about S.A.I.L's Custom Command Feature.
 
 S.A.I.L's Custom command system is basically a programming language in its own right.  
 you input some text and if you use tags you can tell S.A.I.L to run some code to get  
 a different output.
 
-### Tags and how to use them.
+## Creating a Custom command.
+You can create a custom command using S.A.I.L by running the following command:  
+`$NewCC [Command Name] [Contents]`  
+Each user gets a certain amount of Custom command slots based on their position  
+in the server:  
+```
+Base User +10  
+Trusted Role +20  
+Manage Messages Perms +40  
+Administrator Perms +100
+```  
+when you run out of slots you will be unable to create any more custom commands.  
 
-* **\#args#**
-When you create a custom command with \#args# wherever the tag is is replaced with  
-anything written after the custom command name upon executing.  
+
+## Tags and how to use them.
+Custom commands tags are basically code. they allow you to create messages based  
+on variables and other things.
+
+## **\#args#**
+\#args# is the most basic of custom commands. this tag will be replaced with  
+any text placed after the command name upon execution.
 
 ### How to use \#args#  
 ```
 when creating a custom command simply put #args# where you would like text to be  
 replaced as an example here is how we create a simple echo command:  
 "$NewCC Echo #args#"  
-This command when run will now echo anything you put after the command name  
-i.e. "$$Echo Hello World" Will respond with "Hello World".
-
-Note: $$Echo is auto-generated for you on all guilds that S.A.I.L is on.
+This command when run will now echo anything you put after the command name.  
+"$$Echo Hello World" Will respond with "Hello World".
 ```
+Notes:  
+* $$Echo is auto-generated for you on all guilds that S.A.I.L is on.
+* \#args# is limited to 500 chars for all instances of #args# in the custom command  
+for instance if you have 2 instances of #args# then each instance will be limited  
+to 250 chars each.
+
+
+## **\#args!#{[Position]}**
+much like \#args# this tag will grab text that was placed after the command name  
+however unlike \#args# \#args!# will grab a specific word from the position specified  
+when creating the custom command.
+
+### How to use \#args!#{[Position]}
+```
+when creating a custom command simply place #args!#{[Position]} where you like  
+one thing to note is that [Position] should be replaced with a number. here is  
+how you would go about creating a custom command using #args!#:  
+"$NewCC Args! #args!#{2}"
+This command will now print out the word that is placed second when executing it:
+"$$Args! Hello World" will respond with "World"
+```
+Notes:
+* If you use anything other than a number when using this tag it will print  
+out \#ERROR# in place of the tag when you execute the command.
