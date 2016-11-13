@@ -85,9 +85,29 @@ The tag #ifRole# is pretty much the same as and other type of "if" code you need
 to say what you want the role name to contain and the true and false outputs of  
 the command, here is an example:  
 "$NewCC IfRole #ifRole#{Admin;;Hello Admin;; Hello World}"
-this sets it up so that based on weather or not a user has a role with admin in  
+This sets it up so that based on whether or not a user has a role with admin in  
 the name it will respond with either "Hello Admin" if they do and "Hello World"  
 if they don't.
+```
+Notes:
+* Don't try to nest #ifRole# tags or any other tags that use `{}` as it will  
+just print an error.
+* The role name portion of the tag can doesn't need to be the full role name  
+to get the true response, it can just be a portion of it and isn't case sensitive
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#ifName#{[Display Name];;[Response True];;[Response False]}
+The \#ifName# Tag allows you to have a specific response based on the Display  
+Name of the user running the custom command.
+### How to use \#ifName#{}
+```
+The tag #ifName# Works in a very similar way to \#ifRole# in that it responds  
+based on a variable. the way you use it is is as follows:  
+"$NewCC IfName #ifName#{Dawn;;Hello Dawn;; Hello World}"
+This is great for responding to specific people or for hiding something from  
+people without the variable in their display name here, i.e. if my Display name  
+contained "Dawn" and I ran the above command it would respond with "Hello Dawn"  
+but if it didn't it would simply respond with "Hello World"  
 ```
 Notes:
 * Don't try to nest #ifRole# tags or any other tags that use `{}` as it will  
