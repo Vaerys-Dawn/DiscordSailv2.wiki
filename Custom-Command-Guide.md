@@ -112,7 +112,7 @@ but if it didn't it would simply respond with "Hello World"
 Notes:
 * Don't try to nest #ifRole# tags or any other tags that use `{}` as it will  
 just print an error.
-* The role name portion of the tag can doesn't need to be the full role name  
-to get the true response, it can just be a portion of it and isn't case sensitive
+* It's best to use only a part of the Display name unless you want to limit it  
+to a specific user.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
