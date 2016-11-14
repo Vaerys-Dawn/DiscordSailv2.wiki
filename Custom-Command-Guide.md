@@ -229,5 +229,6 @@ This is The second line of the command
 This is The third line This is also the third line"  
 ```
 Notes:
-* \#spacer# can be used to start a command off with an empty line as well.
+* \#spacer# can be used to start a command off with an empty line as well.  
+
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
