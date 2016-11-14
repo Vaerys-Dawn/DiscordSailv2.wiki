@@ -216,3 +216,18 @@ without the tag printing an error
 editor to create your custom commands, if you place this tag at the end of the  
 line and then press enter the command will act as though you didnt press enter.  
 this is mostly useful for making your commands look neat.
+### How to use \#spacer# and \#!break#
+```
+These tags are pretty hard to show how to use but here is an example use of both:  
+"$NewCC spacerBreak #spacer#  
+This is The second line of the command  
+This is The third line #!break#  
+This is also the third line"  
+This command will then respond with  
+"  
+This is The second line of the command  
+This is The third line This is also the third line"  
+```
+Notes:
+* \#spacer# can be used to start a command off with an empty line as well.
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
