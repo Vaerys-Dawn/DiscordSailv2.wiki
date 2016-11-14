@@ -155,3 +155,17 @@ nest it within itself this is useful for having certain tasks editing the output
 tags.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#randNum#{MinNum;;MaxNum}
+\#randNum# is quite literally a random number generator and thats about it.  
+you can specify the max number and the minimum number it draws from.  
+### How to use \#randNum#{}  
+```
+Let's create a basic Roll D6 command for this one.
+"$newCC D6 #randNum{1;;6}"
+"$$D6" will then respond with a number from 1 to 6 inclusive
+```
+Notes:  
+* Don't try to nest #RandNum#{} tags or any other tags that use `{}` as it will  
+just print an error.  
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
