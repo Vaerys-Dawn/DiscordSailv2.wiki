@@ -3,6 +3,8 @@
 ### Subtopics  
 [Creating a Custom Command](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#creating-a-custom-command)  
 
+[Helpful Commands](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#tags-and-how-to-use-them)  
+
 **Tags**  
 [#args#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#args)  
 [#args!#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#argsposition)  
