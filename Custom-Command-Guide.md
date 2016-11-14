@@ -17,6 +17,7 @@ Administrator Perms +100
 ```  
 when you run out of slots you will be unable to create any more custom commands.  
 
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Helpful Commands
 * **$CClist [PageNum/@User/#user#{[UserID]}**  
 This command lists all of the custom commands 16 commands at a time  
@@ -34,11 +35,10 @@ example:
     Is Locked: true  
     Is ShitPost: false  
 ```  
-* **$getCCData [CommandName]*  
+* **$getCCData [CommandName]**  
 This command gives you a download of the raw information about the custom  
 command in the form of a .Json file.  
 This command is useful for seeing how other user's made their commands.  
-
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Tags and how to use them.
