@@ -17,6 +17,29 @@ Administrator Perms +100
 ```  
 when you run out of slots you will be unable to create any more custom commands.  
 
+# Helpful Commands
+* **$CClist [PageNum/@User/#user#{[UserID]}**  
+This command lists all of the custom commands 16 commands at a time  
+you can also see all of the custom commands of a certain user by mentioning  
+them in the command, if you have a user's ID and don't want to mention them  
+or can't mention them you can use the tag #user#{[UserID]} and this will  
+work the same way as mentioning the user in the command  
+* **$CCInfo [Command Name]**  
+This command gives you all of the information about a custom command  
+example:  
+```  
+> Here is the information for command: Echo  
+    Creator: @S.A.I.L v2.0#7261  
+    Time Run: 126  
+    Is Locked: true  
+    Is ShitPost: false  
+```  
+* **$getCCData [CommandName]*  
+This command gives you a download of the raw information about the custom  
+command in the form of a .Json file.  
+This command is useful for seeing how other user's made their commands.  
+
+
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Tags and how to use them.
 Custom commands tags are basically code. they allow you to create messages based  
