@@ -152,6 +152,6 @@ Notes:
 just print an error.  
 * However you can nest #random#()#!r# inside of other tags but you can't nest  
 nest it within itself this is useful for having certain tasks editing the output of other  
-things.
+tags.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
