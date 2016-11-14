@@ -192,3 +192,27 @@ Notes:
 just print an error.  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#author# or #username#  
+\#authour# Replaces the tag with the DisplayName of the user that ran the command.  
+whereas #username# replaces the tag with the user that ran the command's username.  
+### How to use \#author# or \#username#  
+```
+For this we will create a WhoAmI command.  
+"$newCC WhoAmI I am #username# and my nickname is #author#"  
+The command "$$WhoAmI" Will then respond with:  
+"I am Dawn Felstar and my nickname is [Admin] Dawn Felstar"  
+when the user "Dawn Felstar" with nickname "[Admin] Dawn Felstar" runs  
+the command.  
+```
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#spacer# and \#!break#
+These two commands are advanced commands and will not be used by most users  
+\#spacer# gets replaced with a character with nothing in it a blank character  
+this blank character will not take up any space and is great for use with the  
+`IF` tags as it can be placed in either true or false and not show anything   
+without the tag printing an error  
+\#!break# is a tag that you will only really use if you are working in a text  
+editor to create your custom commands, if you place this tag at the end of the  
+line and then press enter the command will act as though you didnt press enter.  
+this is mostly useful for making your commands look neat.
