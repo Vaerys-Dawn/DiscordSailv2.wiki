@@ -9,3 +9,5 @@
 [#random#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#randomrand1rand2rand3)  
 [#ifRole#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifrolerole-nameresponse-trueresponse-false)  
 [#ifName#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifnamedisplay-nameresponse-trueresponse-false)  
+[#ifArgs#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifargstest-toresponse-trueresponse-false)  
+[#replace#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#replacefromto-or-replacefromtor)  
