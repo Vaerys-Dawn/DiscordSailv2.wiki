@@ -116,3 +116,42 @@ just print an error.
 to a specific user.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#ifArgs#{[Test to];;[Response True];;[Response False]}
+The \#ifArgs# Tag allows you to have a specific response based on anything after  
+the command name like #args# but instead of placing text it lets you test and  
+respond based on the contents of the arguments.  
+### How to use \#ifArgs#{}
+```
+#ifArgs# is pretty much used the same way as the other two IF tags you  
+have something you want to test against the arguments of the command  
+and then you have a true and false response  
+"$NewCC ifArgs #ifArgs#{Hello;;How are you;;Hello World}"
+this command will now respond with "How are you" if you run the command  
+"$$ifArgs Hello" which contains the word that it is testing for,  
+alternatively it will respond with "Hello World" if the command does not  
+have the word you are testing for  
+```
+Notes:
+* Don't try to nest #ifArgs# tags or any other tags that use `{}` as it will  
+just print an error.
+* The word or phrase you test for will ignore casing of the letters.
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#replace#{From;;To} or \#replace!#(From::To)#!r#  
+\#replace# is a pretty straight forward tag to use, you tell it what you want replaced  
+and it replaced it with the second perameter.  
+### How to use \#replace#{} or \#replace!#()#!r#  
+```
+Firstly you need to tell it what you want replaced and then what you  
+want it to be changed into:  
+"$newCC Replace #replace#{#text#;;Hello World}#text#"  
+which then when the "$$Replace" command will respond with "Hello World"  
+```
+Notes:  
+* Don't try to nest #random#{} tags or any other tags that use `{}` as it will  
+just print an error.  
+* However you can nest #random#()#!r# inside of other tags but you can't nest  
+nest it within itself this is useful for having certain tasks editing the output of other  
+things.
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
