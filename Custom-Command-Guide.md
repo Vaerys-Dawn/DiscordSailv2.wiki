@@ -223,7 +223,7 @@ These tags are pretty hard to show how to use but here is an example use of both
 This is The second line of the command  
 This is The third line #!break#  
 This is also the third line"  
-This command will then respond with  
+This command will then respond with:  
 "  
 This is The second line of the command  
 This is The third line This is also the third line"  
