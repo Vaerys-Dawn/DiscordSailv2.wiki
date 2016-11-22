@@ -15,3 +15,5 @@
 [#replace# and #replace!#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#replacefromto-or-replacefromtor)  
 [#author# and #username#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#author-or-username)  
 [#spacer# and #!break#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#spacer-and-break)  
+
+## [Updating #info](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Update-Info-Command)
