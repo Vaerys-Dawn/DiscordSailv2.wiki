@@ -12,7 +12,7 @@ Replaces tag with channel mention of the same ID
 ### \#displayName#{[User ID]}  
 Replaces tag with DisplayName of the user with the same ID  
 
-### \#spacer\#
+### \#spacer#\
 Creates a blank character in place of this tag, the blank character does not take up space.
 
 ### \#image#{[Image Location]}
