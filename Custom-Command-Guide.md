@@ -234,15 +234,15 @@ Notes:
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 
 ## \#embedImage#
-allows you to embed your images. meaning that you no longer have to see the Image URL
+allows you to embed your images. meaning that you no longer have to see the Image URL  
 
-### how to use \#embedImage#{}
+### how to use \#embedImage#{}  
 ```
-This tag is pretty straightforward to use, simply
+This tag is pretty straightforward to use, simply  
 put #embedImage#{ImageURL} into your command
 ```
 
 Notes: 
-* this tag is limited to one per command
-* image url must end in .png, .jpg, .gif or .webp
+* this tag is limited to one per command  
+* image url must end in .png, .jpg, .gif or .webp  
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
