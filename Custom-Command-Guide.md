@@ -245,4 +245,5 @@ put #embedImage#{ImageURL} into your command
 Notes: 
 * this tag is limited to one per command  
 * image url must end in .png, .jpg, .gif or .webp  
+
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
