@@ -247,3 +247,18 @@ Notes:
 * image url must end in .png, .jpg, .gif or .webp  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+
+## \#toCaps#
+allows you to set all contents of a command to capital letters.
+
+### how to use \#toCaps#  
+```
+This tag is pretty useful for when you want to have sail shout something
+all you have to do it put #toCaps# into your command and it will turn
+"hello world" into "HELLO WORLD".
+```
+
+Notes: 
+* this tag will mess up URLs when put into a command so be careful.
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
