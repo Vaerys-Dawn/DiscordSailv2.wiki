@@ -16,5 +16,6 @@
 [#author# and #username#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#author-or-username)  
 [#spacer# and #!break#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#spacer-and-break)  
 [#embedImage#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#embedimage)  
+[#toCaps#](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#tocaps)  
   
 ## [Updating #info](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Update-Info-Command)
