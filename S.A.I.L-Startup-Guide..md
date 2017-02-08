@@ -73,3 +73,12 @@ This channel is where all command logging will go if AdminLogging is turned on.
 * Shitpost  
 This channel is where commands with the Shitpost tag enabled on will get locked to  
 if turned on instead of just globally. This channel will also auto assign Shitpost locks to commands created in it.  
+
+## Other Admin commands
+
+### $SetRoleToMention [Role Name] 
+This command will allow you to set up the role that will be mentioned anytime a user tries to bypass the Blacklist or 
+tries to mention more than 8 people at a time.  
+Note: Role must have `Allow anyone to mention this role` Enabled in its role perms.
+### $SetMutedRole [Role Name] 
+This command tells S.A.I.L what role to give those that abuse mentioning more than one user in a message.
