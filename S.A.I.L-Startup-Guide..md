@@ -3,6 +3,15 @@
 Note: Arguments surrounded by `[` and `]` are required.  
 Arguments surrounded by `(` and `)` are optional.  
 
+### $GetGuildInfo  
+This command sends you information about S.A.I.L's Configuration for your server.
+
+### @S.A.I.L SetCommandPrefix [Prefix]  
+sets your server's command prefix  
+
+### @S.A.I.L SetCCPrefix [Prefix]  
+sets your server's Custom command prefix.  
+
 ## The Help Command Tree
 Its always Important to remember the way that you can get command information  
 from S.A.I.L, This is the Help tree.
