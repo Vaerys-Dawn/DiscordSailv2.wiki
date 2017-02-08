@@ -1,0 +1,66 @@
+# Setting up S.A.I.L  
+
+##  Helpful commands.
+
+Note: Arguments surrounded by `[` and `]` are required.  
+Arguments surrounded by `(` and `)` are optional.  
+
+### The Help Command Tree
+Its always Important to remember the way that you can get command information  
+from S.A.I.L, This is the Help tree.
+
+**$Help > $Help [Command Type] > $Info [Command]**
+
+The Help command lists all of the avalible commands, and the Info command  
+gives you a brief run down of what you need to know about each command.
+
+### Channels and Toggles  
+Two commands you should get familiar with are $ChannelHere and $Toggle.  
+  
+These two commands help you set up everything to do with things such as where  
+you can run commands to what sort of admin tools are abalible to you.  
+
+**$Toggle (Toggle Type)**  
+* Login Message `(Default: true)`   
+This one Is broken right now but is supposed to let you see S.A.I.L's login message.
+* GeneralLogging `(Default: false)`  
+This one allows you to see who ran what commands when and with what arguments.  
+(Does not include admin commands that is a seperate toggle)  
+requires the general logging channel to be set up.
+* AdminLogging `(Default: false)`  
+This one lets you see what Admin commands have been run and what arguments were used.  
+requires the Admin Logging channel to be set up.
+* Blacklisting `(Default: false)`  
+Currently not fully implemented but if enabed and you have trusted roles set up it will  
+deny users without a trusted role from posting discord invites. will also mention staff  
+if you have the roletomention set up. (See $SetRoleToMenntion)
+* MentionSpam `(Default: true)`  
+Mention spam when enabled will deny anyone without the mention everyone permission from  
+mentioning more than 8 users at a time sending a Mention to staff in you have the RoletoMention  
+set up. (See $SetRoleToMenntion)
+* MuteRepeatOffender `(Default: true)`  
+when the mention spam filter ist triggered 3 times it will automatically mute the offender if the  
+muted role is set up. (see $SetMutedRole)
+* DailyMessage `(Default: true)`  
+This one is a fairly fun one. every day at 0:00am UTC S.A.I.L does backups and then changes it's avatar  
+one of 7, when this happens if turned on it will also send a message to the general channel if set up  
+based on the avatar for that day.  
+* ShitpostFiltering `(Default: false)`  
+This one Simply locks Custom commands that have the Shitpost Tag on them to the Shitpost channel   
+this is useful for stopping unwanted custom commands from seeping out into channels like general.  
+(See EditCC)  
+* CompEntries `(Default: false)`  
+This one just toggles wether or not users can use $EnterComp  
+* CompEntries `(Default: false)`  
+This one just toggles wether or not users can use $Vote  
+
+**ChannelHere (Channel Type)**  
+* General  
+This channel is where Daily Messages will be sent and where Login Messages will be sent.
+* BotCommands  
+If set up users can only run commands like $Role and $Modifier in there instead of globaly.
+* Admin  
+Where The command $report will send its reports.
+* Info 
+The channel you have set up for posting things like Rules and information, this if setup will  
+allow you to auto generate an information channel. (see 
