@@ -34,8 +34,7 @@ deny users without a trusted role from posting discord invites. will also mentio
 if you have the roletomention set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name)
 * MentionSpam `(Default: true)`  
 Mention spam when enabled will deny anyone without the mention everyone permission from  
-mentioning more than 8 users at a time sending a Mention to staff in you have the RoletoMention  
-set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name)
+mentioning more than 8 users at a time sending a Mention to staff in you have the RoletoMention set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name)
 * MuteRepeatOffender `(Default: true)`  
 when the mention spam filter ist triggered 3 times it will automatically mute the offender if the  
 muted role is set up. [*(see $SetMutedRole)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setmutedrole-role-name)
