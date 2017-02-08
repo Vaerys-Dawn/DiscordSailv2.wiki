@@ -31,7 +31,7 @@ requires the Admin Logging channel to be set up.
 * Blacklisting `(Default: false)`  
 Currently not fully implemented but if enabed and you have trusted roles set up it will  
 deny users without a trusted role from posting discord invites. will also mention staff  
-if you have the roletomention set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name)
+if you have the roletomention set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name) [*(See $SetTrustedRoles)*]()
 * MentionSpam `(Default: true)`  
 Mention spam when enabled will deny anyone without the mention everyone permission from  
 mentioning more than 8 users at a time sending a Mention to staff in you have the RoletoMention set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name)
