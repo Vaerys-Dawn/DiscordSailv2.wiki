@@ -1,11 +1,9 @@
-# Setting up S.A.I.L  
-
-##  Helpful commands.
+#  Helpful commands.
 
 Note: Arguments surrounded by `[` and `]` are required.  
 Arguments surrounded by `(` and `)` are optional.  
 
-### The Help Command Tree
+## The Help Command Tree
 Its always Important to remember the way that you can get command information  
 from S.A.I.L, This is the Help tree.
 
@@ -14,13 +12,13 @@ from S.A.I.L, This is the Help tree.
 The Help command lists all of the avalible commands, and the Info command  
 gives you a brief run down of what you need to know about each command.
 
-### Channels and Toggles  
+## Channels and Toggles  
 Two commands you should get familiar with are $ChannelHere and $Toggle.  
   
 These two commands help you set up everything to do with things such as where  
 you can run commands to what sort of admin tools are abalible to you.  
 
-**$Toggle (Toggle Type)**  
+### $Toggle (Toggle Type)  
 * Login Message `(Default: true)`   
 This one Is broken right now but is supposed to let you see S.A.I.L's login message.
 * GeneralLogging `(Default: false)`  
@@ -54,7 +52,7 @@ This one just toggles wether or not users can use $EnterComp
 * CompEntries `(Default: false)`  
 This one just toggles wether or not users can use $Vote  
 
-**ChannelHere (Channel Type)**  
+### ChannelHere (Channel Type)  
 * General  
 This channel is where Daily Messages will be sent and where Login Messages will be sent.
 * BotCommands  
