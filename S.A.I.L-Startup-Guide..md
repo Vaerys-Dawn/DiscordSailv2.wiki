@@ -78,4 +78,6 @@ This command will allow you to set up the role that will be mentioned anytime a 
 tries to mention more than 8 people at a time.  
 Note: Role must have `Allow anyone to mention this role` Enabled in its role perms.
 ### $SetMutedRole [Role Name] 
-This command tells S.A.I.L what role to give those that abuse mentioning more than one user in a message.
+This command tells S.A.I.L what role to give those that abuse mentioning more than one user in a message.  
+### $TrustedRole +/-/add/del [Role name]  
+This command lets you set up trusted roles 
