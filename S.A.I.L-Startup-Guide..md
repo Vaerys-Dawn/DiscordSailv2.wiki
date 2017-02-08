@@ -72,5 +72,4 @@ This channel is where all command logging will go if GeneralLogging is turned on
 This channel is where all command logging will go if AdminLogging is turned on.  
 * Shitpost  
 This channel is where commands with the Shitpost tag enabled on will get locked to  
-if turned on instead of just globally. This channel will also auto assign Shitpost locks to commands  
-created in it.  
+if turned on instead of just globally. This channel will also auto assign Shitpost locks to commands created in it.  
