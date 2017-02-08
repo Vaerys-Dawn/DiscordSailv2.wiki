@@ -61,6 +61,16 @@ This channel is where Daily Messages will be sent and where Login Messages will 
 If set up users can only run commands like $Role and $Modifier in there instead of globaly.
 * Admin  
 Where The command $report will send its reports.
-* Info 
+* Info   
 The channel you have set up for posting things like Rules and information, this if setup will  
-allow you to auto generate an information channel. (see 
+allow you to auto generate an information channel. [*(see Update Info)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Update-Info-Command)
+* Servers  
+This channel will lock users to be only able to run Server commands in there instead of globaly.  
+* ServerLog  
+This channel is where all command logging will go if GeneralLogging is turned on.  
+* AdminLog  
+This channel is where all command logging will go if AdminLogging is turned on.  
+* Shitpost  
+This channel is where commands with the Shitpost tag enabled on will get locked to  
+if turned on instead of just globally. This channel will also auto assign Shitpost locks to commands  
+created in it.  
