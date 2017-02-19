@@ -48,8 +48,8 @@ mentioning more than 8 users at a time sending a Mention to staff in you have th
 when the mention spam filter ist triggered 3 times it will automatically mute the offender if the  
 muted role is set up. [*(see $SetMutedRole)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setmutedrole-role-name)
 * DailyMessage `(Default: true)`  
-This one is a fairly fun one. every day at 0:00am UTC S.A.I.L does backups and then changes it's avatar  
-one of 7, when this happens if turned on it will also send a message to the general channel if set up  
+This one is a fairly fun one. every day at 0:00am UTC S.A.I.L does backups and then changes it's avatar to
+one of 7, when this happens if turned on it will also send a message to the general channel if set up 
 based on the avatar for that day.  
 * ShitpostFiltering `(Default: false)`  
 This one Simply locks Custom commands that have the Shitpost Tag on them to the Shitpost channel   
