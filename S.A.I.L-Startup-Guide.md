@@ -52,7 +52,7 @@ This one is a fairly fun one. every day at 0:00am UTC S.A.I.L does backups and t
 one of 7, when this happens if turned on it will also send a message to the general channel if set up 
 based on the avatar for that day.  
 * ShitpostFiltering `(Default: false)`  
-This one Simply locks Custom commands that have the Shitpost Tag on them to the Shitpost channel   
+This one Simply locks Custom commands that have the Shitpost Tag on them to the Shitpost channel 
 this is useful for stopping unwanted custom commands from seeping out into channels like general. 
 (See EditCC)  
 * CompEntries `(Default: false)`  
