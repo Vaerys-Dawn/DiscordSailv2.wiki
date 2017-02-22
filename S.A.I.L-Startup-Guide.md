@@ -65,7 +65,7 @@ one of 7, when this happens if turned on it will also send a message to the gene
 based on the avatar for that day.  
 * RateLimiting `(Default: false)`  
 Will Limit the amount of messages a user without Manage Messages permissions can send per 10 seconds.  
-Setting the rate limit is done Via $setRatelimit [Max per 10mins].
+Setting the rate limit is done Via $setRatelimit [Max per 10Secs].
 * ShitpostFiltering `(Default: false)`  
 This one Simply locks Custom commands that have the Shitpost Tag on them to the Shitpost channel 
 this is useful for stopping unwanted custom commands from seeping out into channels like general. 
