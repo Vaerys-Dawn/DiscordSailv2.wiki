@@ -28,6 +28,7 @@ These two commands help you set up everything to do with things such as where
 you can run commands to what sort of admin tools are abalible to you.  
 
 ### $Toggle (Toggle Type)  
+**TOGGLES**
 * Login Message `(Default: true)`   
 This one Is broken right now but is supposed to let you see S.A.I.L's login message.
 * GeneralLogging `(Default: false)`  
@@ -37,9 +38,20 @@ requires the general logging channel to be set up.
 * AdminLogging `(Default: false)`  
 This one lets you see what Admin commands have been run and what arguments were used.  
 requires the Admin Logging channel to be set up.
-* Blacklisting `(Default: false)`  
-Currently not fully implemented but if enabed and you have trusted roles set up it will  
-deny users without a trusted role from posting discord invites. will also mention staff  
+* EditLogging `(Default: false)`  
+Will post the old message after a message is edited to the general logging channel.  
+requires the General Logging channel to be set up.
+* DeleteLogging`(Default: false)`  
+Will post all deleted messages to the general logging channel.
+requires the General Logging channel to be set up.
+* JoinLeaveLogging`(Default: false)`  
+Will send a message when a user joins or leaves the server to the general logging channel.  
+requires the General Logging channel to be set up.
+* UserRoleLogging `(Default: false)`  
+Will send a message detailing user role updates to the general logging channel.  
+requires the General Logging channel to be set up.
+* DenyInvites `(Default: false)`  
+will deny users without a trusted role from posting discord invites. will also mention staff  
 if you have the roletomention set up. [*(See $SetRoleToMenntion)*](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/S.A.I.L-Startup-Guide.#setroletomention-role-name) [*(See $SetTrustedRoles)*]()
 * MentionSpam `(Default: true)`  
 Mention spam when enabled will deny anyone without the mention everyone permission from  
@@ -51,14 +63,25 @@ muted role is set up. [*(see $SetMutedRole)*](https://github.com/Vaerys-Dawn/Dis
 This one is a fairly fun one. every day at 0:00am UTC S.A.I.L does backups and then changes it's avatar to
 one of 7, when this happens if turned on it will also send a message to the general channel if set up 
 based on the avatar for that day.  
+* RateLimiting `(Default: false)`  
+Will Limit the amount of messages a user without Manage Messages permissions can send per 10 seconds.  
+Setting the rate limit is done Via $setRatelimit [Max per 10mins].
 * ShitpostFiltering `(Default: false)`  
 This one Simply locks Custom commands that have the Shitpost Tag on them to the Shitpost channel 
 this is useful for stopping unwanted custom commands from seeping out into channels like general. 
 (See EditCC)  
-* CompEntries `(Default: false)`  
+* CompEntries `(Default: false)`   
 This one just toggles wether or not users can use $EnterComp  
-* CompEntries `(Default: false)`  
+* CompEntries `(Default: false)`   
 This one just toggles wether or not users can use $Vote  
+
+**MODULES**
+* ModuleComp `(Default: false)`  
+Will allow access to the Competition Type commands.  
+* ModuleChars `(Default: true)`  
+Will allow access to the Character Type commands.
+* ModuleServers `(Default: true)`  
+Will allow access to the Servers Type commands. 
 
 ### ChannelHere (Channel Type)  
 * General  
