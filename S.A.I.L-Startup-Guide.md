@@ -28,7 +28,6 @@ These two commands help you set up everything to do with things such as where
 you can run commands to what sort of admin tools are abalible to you.  
 
 ### $Toggle (Toggle Type)  
-**TOGGLES**
 * Login Message `(Default: true)`   
 This one Is broken right now but is supposed to let you see S.A.I.L's login message.
 * GeneralLogging `(Default: false)`  
@@ -75,13 +74,19 @@ This one just toggles wether or not users can use $EnterComp
 * CompEntries `(Default: false)`   
 This one just toggles wether or not users can use $Vote  
 
-**MODULES**
-* ModuleComp `(Default: false)`  
+### $Module (Toggle Type)  
+* Comp `(Default: false)`  
 Will allow access to the Competition Type commands.  
-* ModuleChars `(Default: true)`  
+* Chars `(Default: true)`  
 Will allow access to the Character Type commands.
-* ModuleServers `(Default: true)`  
+* Servers `(Default: true)`  
 Will allow access to the Servers Type commands. 
+* Roles `(Default: true)`  
+Will allow access to the Roles Type commands. 
+* CC `(Default: true)`  
+Will allow access to the CC Type commands. 
+* UserInfo `(Default: true)`  
+Will allow access to The UserInfo/SetGender/SetQuote commands. 
 
 ### ChannelHere (Channel Type)  
 * General  
