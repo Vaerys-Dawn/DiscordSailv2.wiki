@@ -74,7 +74,7 @@ This one just toggles wether or not users can use $EnterComp
 * CompEntries `(Default: false)`   
 This one just toggles wether or not users can use $Vote  
 
-### $Module (Toggle Type)  
+### $Module (Module Type)  
 * Comp `(Default: false)`  
 Will allow access to the Competition Type commands.  
 * Chars `(Default: true)`  
