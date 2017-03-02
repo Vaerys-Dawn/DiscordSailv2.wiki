@@ -87,6 +87,9 @@ Will allow access to the Roles Type commands.
 Will allow access to the CC Type commands. 
 * UserInfo `(Default: true)`  
 Will allow access to The UserInfo/SetGender/SetQuote commands. 
+* ModMute `(Default: true)`  
+Allows Anyone With Manage Messages to mute users lower on the hirachey than them via the $Mute command.
+(enables/disables the $mute command)
 
 ### ChannelHere (Channel Type)  
 * General  
