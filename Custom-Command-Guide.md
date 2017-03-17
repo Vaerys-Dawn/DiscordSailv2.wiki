@@ -144,7 +144,8 @@ will replace the tag with a response based on if #args# is empty or not.
 
 ### how to use \#ifArgsEmpty#  
 ```
-#ifArgsEmpty# is great to set up default responses if the user doesnt give you any arguments.
+#ifArgsEmpty# is great to set up default responses if the   
+user doesnt give you any arguments.
 
 e.g. $newCC Hello #ifArgsEmpty#{Hello;;World}
 $$hello -> Hello
