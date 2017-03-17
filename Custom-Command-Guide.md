@@ -233,6 +233,21 @@ Notes:
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 
+## \#toCaps#
+allows you to set all contents of a command to capital letters.
+
+### how to use \#toCaps#  
+```
+This tag is pretty useful for when you want to have sail shout something
+all you have to do it put #toCaps# into your command and it will turn
+"hello world" into "HELLO WORLD".
+```
+
+Notes: 
+* this tag will mess up URLs when put into a command so be careful.
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+
 ## \#embedImage#
 allows you to embed your images. meaning that you no longer have to see the Image URL  
 
@@ -248,17 +263,16 @@ Notes:
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 
-## \#toCaps#
-allows you to set all contents of a command to capital letters.
+## \#delCall#
+Deletes the message used to send the custom command  
 
-### how to use \#toCaps#  
+### how to use \#delCall#  
 ```
-This tag is pretty useful for when you want to have sail shout something
-all you have to do it put #toCaps# into your command and it will turn
-"hello world" into "HELLO WORLD".
+This tag is pretty straightforward to use, simply  
+put #delCall# into your command
 ```
 
 Notes: 
-* this tag will mess up URLs when put into a command so be careful.
+* this tag is limited to one per command  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
