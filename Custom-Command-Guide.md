@@ -139,6 +139,22 @@ just print an error.
 to a specific user.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+## \#ifArgsEmpty#{[Response True];;[Response False]}
+will replace the tag with a response based on if #args# is empty or not. 
+
+### how to use \#ifArgsEmpty#  
+```
+#ifArgsEmpty# is great to set up default responses if the user doesnt give you any arguments.
+
+e.g. $newCC Hello #ifArgsEmpty#{Hello;;World}
+$$hello -> Hello
+$$hello there -> World
+```
+
+Notes: 
+* dont try to nest this command within other commands that use `{`or `}`
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 ## \#ifArgs#{[Test to];;[Response True];;[Response False]}
 The \#ifArgs# Tag allows you to have a specific response based on anything after  
 the command name like #args# but instead of placing text it lets you test and  
