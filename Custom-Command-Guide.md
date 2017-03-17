@@ -153,7 +153,9 @@ $$hello there -> World
 ```
 
 Notes: 
-* dont try to nest this command within other commands that use `{`or `}`
+* Don't try to nest #ifArgsEmpty# tags or any other tags that use `{}` as it will  
+just print an error.
+* The word or phrase you test for will ignore casing of the letters.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 ## \#ifArgs#{[Test to];;[Response True];;[Response False]}
