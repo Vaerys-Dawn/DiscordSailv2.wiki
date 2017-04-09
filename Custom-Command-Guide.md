@@ -59,8 +59,8 @@ This command when run will now echo anything you put after the command name.
 ```
 Notes:  
 * $$Echo is auto-generated for you on all guilds that S.A.I.L is on.
-* \<args> is limited to 500 chars for all instances of #args# in the custom command  
-for instance if you have 2 instances of #args# then each instance will be limited  
+* \<args> is limited to 500 chars for all instances of <args> in the custom command  
+for instance if you have 2 instances of <args> then each instance will be limited  
 to 250 chars each.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
@@ -160,7 +160,7 @@ just print an error.
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 ## \<ifArgs>{[Test to];;[Response True];;[Response False]}
 The \<ifArgs> Tag allows you to have a specific response based on anything after  
-the command name like #args# but instead of placing text it lets you test and  
+the command name like <args> but instead of placing text it lets you test and  
 respond based on the contents of the arguments.  
 ### How to use \<ifArgs>{}
 ```
