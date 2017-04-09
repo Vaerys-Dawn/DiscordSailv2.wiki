@@ -51,7 +51,7 @@ any text placed after the command name upon execution.
 
 ### How to use \<args>  
 ```
-When creating a custom command simply put #args# where you would like text to be  
+When creating a custom command simply put <args> where you would like text to be  
 replaced as an example here is how we create a simple echo command:  
 "$NewCC Echo <args>"  
 This command when run will now echo anything you put after the command name.  
