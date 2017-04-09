@@ -89,7 +89,7 @@ command. you can put as many options as you like as long as you don't go over th
 limit.
 ### How to use \<random>{}
 ```
-Creating a custom command using #random# is fairly simple here is an example:  
+Creating a custom command using <random> is fairly simple here is an example:  
 "$NewCC random <random>{Hello;;World}"
 This command will then choose at random the output:
 "$$random" will respond with either "Hello" or "World" at random.
