@@ -19,11 +19,11 @@ when you run out of slots you will be unable to create any more custom commands.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Helpful Commands
-* **$CClist [PageNum/@User/#user#{[UserID]}**  
+* **$CClist [PageNum/@User/userID}**  
 This command lists all of the custom commands 16 commands at a time  
 you can also see all of the custom commands of a certain user by mentioning  
 them in the command, if you have a user's ID and don't want to mention them  
-or can't mention them you can use the tag #user#{[UserID]} and this will  
+or can't mention them you can just use UserID and this will  
 work the same way as mentioning the user in the command  
 * **$CCInfo [Command Name]**  
 This command gives you all of the information about a custom command  
