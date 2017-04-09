@@ -16,7 +16,7 @@
 [\<ifName>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifnamedisplay-nameresponse-trueresponse-false)  
 [\<ifArgsEmpty>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifargsemptyresponse-trueresponse-false)  
 [\<ifArgs>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifargstest-toresponse-trueresponse-false)  
-[<replace> and \<replace!>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#replacefromto-or-replacefromtor)  
+[\<replace> and \<replace!>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#replacefromto-or-replacefromtor)  
 [\<author> and \<username>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#author-and-username)  
 [\<spacer> and \<!break>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#spacer-and-break)  
 [\<toCaps>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#tocaps)  
