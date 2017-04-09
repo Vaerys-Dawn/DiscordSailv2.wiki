@@ -46,7 +46,7 @@ Custom commands tags are basically code. they allow you to create messages based
 on variables and other things.
 
 ## **\<args>**
-\#args# is the most basic of custom commands. this tag will be replaced with  
+\<args> is the most basic of custom commands. this tag will be replaced with  
 any text placed after the command name upon execution.
 
 ### How to use \<args>  
