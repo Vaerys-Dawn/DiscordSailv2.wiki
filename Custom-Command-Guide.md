@@ -211,7 +211,7 @@ Notes:
 just print an error.  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
-## \<author> or <username>  
+## \<author> or \<username>  
 \<authour> Replaces the tag with the DisplayName of the user that ran the command.  
 whereas <username> replaces the tag with the user that ran the command's username.  
 ### How to use \<author> or \<username>  
