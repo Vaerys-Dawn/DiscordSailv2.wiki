@@ -313,6 +313,6 @@ $$roll error >> You must supply a number.
 ```
 
 Notes: 
-* 
+* Should not be placed within other tags.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
