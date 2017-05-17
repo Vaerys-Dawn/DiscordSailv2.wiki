@@ -295,3 +295,24 @@ Notes:
 * this tag is limited to one per command  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
+
+## \<repError>{ReplaceWith}
+Replaces #ERROR# with the arguments supplied
+
+### how to use \<repError>  
+```
+This will run after all of the tags that can output #ERROR#,
+using this will allow you to remove the #ERROR# tag and replace it
+with something else
+e.g.
+$newCC roll <randNum>{1;;<args>}
+$$roll error >> #ERROR#
+$$roll 20 >> 13
+$editcc roll append <repError>{You must supply a number.}
+$$roll error >> You must supply a number.
+```
+
+Notes: 
+* 
+
+[To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
