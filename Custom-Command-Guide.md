@@ -41,7 +41,7 @@ command in the form of a .txt file.
 This command is useful for seeing how other user's made their commands.  
 
 * **$EditCC [CommandName] (Mode) [Args]**  
-This command will allow you to edit your custom commands.
+This command will allow you to edit your custom commands.  
 **Modes**:  
 \- replace: will just replace all of the contents in your command with the new contents.  (default mode)
 \- ToEmbed: Will attempt to add the <embedImage> tag to your command.  
