@@ -49,7 +49,7 @@ This command will allow you to edit your custom commands.
 \- append: will append the Args to the end of your command.  
 **Admin Modes**:  
 \- Shitpost: will toggle the shitpost setting for the command.  
-\- Lock: will toggle the locked settinf for the command.  
+\- Lock: will toggle the locked setting for the command.  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Tags and how to use them.
@@ -192,7 +192,7 @@ just print an error.
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 ## \<replace>{From;;To} or \<replace!>(From::To)</r>  
 \<replace> is a pretty straight forward tag to use, you tell it what you want replaced  
-and it replaced it with the second perameter.  
+and it replaced it with the second parameter.  
 ### How to use <replace>{} or \<replace!>()<\r>  
 ```
 Firstly you need to tell it what you want replaced and then what you  
@@ -209,7 +209,7 @@ tags.
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)  
 ## \<randNum>{MinNum;;MaxNum}
-\<randNum> is quite literally a random number generator and thats about it.  
+\<randNum> is quite literally a random number generator and that's about it.  
 you can specify the max number and the minimum number it draws from.  
 ### How to use \<randNum>{}  
 ```
@@ -244,7 +244,7 @@ this blank character will not take up any space and is great for use with the
 without the tag printing an error  
 \<!break> is a tag that you will only really use if you are working in a text  
 editor to create your custom commands, if you place this tag at the end of the  
-line and then press enter the command will act as though you didnt press enter.  
+line and then press enter the command will act as though you didn't press enter.  
 this is mostly useful for making your commands look neat.
 ### How to use \<spacer> and \<!break>
 ```
