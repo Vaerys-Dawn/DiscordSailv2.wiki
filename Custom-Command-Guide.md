@@ -44,7 +44,7 @@ This command is useful for seeing how other user's made their commands.
 This command will allow you to edit your custom commands.  
 **Modes**:  
 \- replace: will just replace all of the contents in your command with the new contents.  
-*(default mode)*  
+  *(default mode)*  
 \- ToEmbed: Will attempt to add the <embedImage> tag to your command.  
 \- delCall: will add the <delcall> tag to your command.  
 \- append: will append the Args to the end of your command.  
