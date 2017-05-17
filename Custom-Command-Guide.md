@@ -37,8 +37,20 @@ example:
 ```  
 * **$getCCData [CommandName]**  
 This command gives you a download of the raw information about the custom  
-command in the form of a .Json file.  
+command in the form of a .txt file.  
 This command is useful for seeing how other user's made their commands.  
+
+* **EditCC [CommandName] (Mode) [Args]  
+This command will allow you to edit your custom commands.
+the modes available to you are:  
+- replace: will just replace all of the contents in your command with the new contents.  (default mode)
+- ToEmbed: Will attempt to add the <embedImage> tag to your command.  
+- delCall: will add the <delcall> tag to your command.  
+- append: will append the Args to the end of your command.  
+
+Admin Modes:
+- Shitpost: will toggle the shitpost setting for the command.  
+- Lock: will toggle the locked settinf for the command.  
 
 [To top](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide)
 # Tags and how to use them.
