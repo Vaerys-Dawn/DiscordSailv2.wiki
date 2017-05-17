@@ -40,7 +40,7 @@ This command gives you a download of the raw information about the custom
 command in the form of a .txt file.  
 This command is useful for seeing how other user's made their commands.  
 
-* **EditCC [CommandName] (Mode) [Args]**  
+* **$EditCC [CommandName] (Mode) [Args]**  
 This command will allow you to edit your custom commands.
 the modes available to you are:  
 \- replace: will just replace all of the contents in your command with the new contents.  (default mode)
