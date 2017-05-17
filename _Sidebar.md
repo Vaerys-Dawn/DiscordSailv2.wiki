@@ -19,6 +19,7 @@
 [\<replace> and \<replace!>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#replacefromto-or-replacefromto)  
 [\<randNum>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#randnumminnummaxnum)  
 [\<author> and \<username>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#author-and-username)  
+[\<repError>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#reperrorreplacewith)  
 [\<spacer> and \<!break>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#spacer-and-break)  
 [\<toCaps>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#tocaps)  
 [\<embedImage>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#embedimage)  
