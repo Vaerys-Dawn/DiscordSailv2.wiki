@@ -47,7 +47,6 @@ the modes available to you are:
 \- ToEmbed: Will attempt to add the <embedImage> tag to your command.  
 \- delCall: will add the <delcall> tag to your command.  
 \- append: will append the Args to the end of your command.  
-
 Admin Modes:
 \- Shitpost: will toggle the shitpost setting for the command.  
 \- Lock: will toggle the locked settinf for the command.  
