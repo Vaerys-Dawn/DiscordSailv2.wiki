@@ -6,14 +6,14 @@ bot or ask the bot host to upload the file for you, this will change in a later 
 
 ## Tags that can be used.  
 
-### \#channel#{[Channel ID]}  
+### \<channel>{[Channel ID]}  
 Replaces tag with channel mention of the same ID  
 
-### \#displayName#{[User ID]}  
+### \<displayName>{[User ID]}  
 Replaces tag with DisplayName of the user with the same ID  
 
-### \#spacer#  
+### \<spacer>  
 Creates a blank character in place of this tag, the blank character does not take up space.
 
-### \#image#{[Image Location]}
+### \<image>{[Image Location]}
 Sends an image in place of the tag, the file location should be in the Server's "[GuildId]/Images/" folder
