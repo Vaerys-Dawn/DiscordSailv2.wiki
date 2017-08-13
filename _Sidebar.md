@@ -10,6 +10,8 @@
 
 **Tags**  
 [\<args>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#args)  
+[\<spacer> and \<!break>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#spacer-and-break)  
+[\<author> and \<username>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#author-and-username)  
 [\<args!>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#argsposition)  
 [\<random>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#randomrand1rand2rand3)  
 [\<ifRole>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifrolerole-nameresponse-trueresponse-false)  
@@ -18,9 +20,7 @@
 [\<ifArgs>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#ifargstest-toresponse-trueresponse-false)  
 [\<replace> and \<replace!>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#replacefromto-or-replacefromto)  
 [\<randNum>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#randnumminnummaxnum)  
-[\<author> and \<username>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#author-and-username)  
 [\<repError>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#reperrorreplacewith)  
-[\<spacer> and \<!break>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#spacer-and-break)  
 [\<toCaps>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#tocaps)  
 [\<embedImage>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#embedimage)  
 [\<delCall>](https://github.com/Vaerys-Dawn/DiscordSailv2/wiki/Custom-Command-Guide#delcall)  
