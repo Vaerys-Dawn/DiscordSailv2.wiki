@@ -13,7 +13,10 @@ Is
 A
 List
 ```
-
+or
+```
+Hello, World, This, Is, Also, A, List.
+```
 ## Log Channel Messages
 * User references must be bold and formatted as **@Username#Descrim**  
 e.g. **@Dawn Felstar#1234**
