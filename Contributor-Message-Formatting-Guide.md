@@ -3,7 +3,7 @@
 * All non-pagelike messages must start with `>`  
 e.g. > Hello User
 
-## lists
+## Lists
 * When Showing a list it should be contained within a codeblock. e.g.
 ```
 Hello
