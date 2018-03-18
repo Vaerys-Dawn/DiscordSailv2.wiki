@@ -1,7 +1,18 @@
+
+## General Messages
 * All non-pagelike messages must start with `>`  
 e.g. > Hello User
-* 
 
+## lists
+* When Showing a list it should be contained within a codeblock. e.g.
+```
+Hello
+World
+This
+Is
+A
+List
+```
 
 ## Log Channel Messages
 * User references must be bold and formatted as **@Username#Descrim**  
