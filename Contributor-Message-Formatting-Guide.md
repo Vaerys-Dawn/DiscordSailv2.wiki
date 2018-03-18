@@ -4,4 +4,6 @@ e.g. > Hello User
 
 
 ## Log Channel Messages
-* User references must be bold and formatted as **@Username#Descrim**
+* User references must be bold and formatted as **@Username#Descrim**  
+* The action that the message is logging must start with a capital and be bolded  
+e.g. **@Dawn Felstar#1234** has **Joined** the server.
