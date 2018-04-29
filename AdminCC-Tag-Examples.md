@@ -1,5 +1,6 @@
 ## Choose Your own adventure
-```<path:Start>{Welcome to the dungeon, 3 paths stand before you what will you choose:  
+```
+<path:Start>{Welcome to the dungeon, 3 paths stand before you what will you choose:  
 **A** = Dark and slimy  
 **B** = Brightly lit  
 **C** = Windy  
@@ -8,14 +9,17 @@ Choose your path by running `$!Dungeon [PathID]`<!break>
 <path:A>{You find some treasure. <addPixels:20>.<clearAllPaths>}<!break>  
 <path:B>{You fall down a pit and die. <removePixels:20>.<clearAllPaths>}<!break>  
 <path:C>{This Path just leads to the exit go back and try a different path?}<!break>  
-<noPath>{Invalid Choice.}```
+<noPath>{Invalid Choice.}
+```
 
 ## Slot Machine
-```{Slot Machine}
+```
+{Slot Machine}
 <shuffle:3>{🔵;;✴;;❤;;🔵;;✴;;❤;;🔵;;✴;;❤}
 <random>{🔵✴✴;;❤✴✴;;✴✴✴<addPixels:70>;;🔵🔵✴;;🔵✴🔵;;✴✴✴;;🔵✴❤;;🔵❤❤;;❤❤✴;;❤❤❤<addPixels:50>;;🔵🔵✴;;🔵🔵🔵<addPixels:20>}
 <shuffle:3>{🔵;;✴;;❤;;🔵;;✴;;❤;;🔵;;✴;;❤}
-<remPixels:10>```
+<remPixels:10>
+```
 
 ## Quiz
 ```
