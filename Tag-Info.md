@@ -82,7 +82,7 @@ replaces the tag with the word at the position of the first argument.
 
 ### \<limitTry>  
 When activated if the user has been added to the Try list for this command it will return with the contents of the tag and close the admin cc process, else it will remove itself.  
-**Usage:** \<limitTry>\{Contents}
+**Usage:** \<limitTry>{Contents}
 
 ### \<random>  
 Replaces the tag with a random value.  
@@ -94,7 +94,7 @@ Replaces the first argument with a random value.
 
 ### \<shuffle>  
 Randomly selects an amount of variables based on the amount specified in the subtag and joins them together with the separator variable.  
-**Usage:** \<shuffle:([\w| ]+?)>\{Separator;;Rand1;;Rand2;;Rand3...}
+**Usage:** \<shuffle:Amount>{Separator;;Rand1;;Rand2;;Rand3...}
 
 ### \<ifRole>  
 Replaces the tag with true if user running the command has a Role that contains argument and false if they do not.  
@@ -142,7 +142,7 @@ Uses a regular expression to replace parts of the command with the second argume
 
 ### \<shuffleReplace>  
 Randomly selects an amount of variables based on the amount specified in the subtag and joins them together with the separator variable and then replaces the first variable with the complete set.  
-**Usage:** \<shuffleReplace:([\w| ]+?)>\{ReplaceThis;;Separator;;Rand1;;Rand2;;Rand3...}
+**Usage:** \<shuffleReplace:Amount>{ReplaceThis;;Separator;;Rand1;;Rand2;;Rand3...}
 
 ### \<randNum>  
 replaces the tag with a number between the first argument and last argument inclusive.  
@@ -160,29 +160,29 @@ Replaces any tag errors with the first argument.
 If the user has the Path Key specifies in the SubTag it will replace itself with the contents of the tag, else it will remove itself.
 However if the SubTag is set to "Start" it will act as if the user has that key unless they have any other keys.
 When activated the tag will remove any keys the user may have to the path.  
-**Usage:** \<path:([\w| ]+?)>\{Contents}
+**Usage:** \<path:PathID>{Contents}
 
 ### \<noPath>  
 If the user has Path Keys and no paths have been activated it will replace itself with the contents of the tag, else it will remove itself.  
-**Usage:** \<noPath>\{Contents}
+**Usage:** \<noPath>{Contents}
 
 ### \<pathRandom>  
 If the user has the Path Key specifies in the SubTag it will replace itself with one of the randomly chosen variables of the tag, else it will remove itself.
 However if the SubTag is set to "Start" it will act as if the user has that key unless they have any other keys.
 When activated the tag will remove any keys the user may have to the path.  
-**Usage:** \<pathRandom:([\w| ]+?)>\{Rand1;;Rand2;;Rand3...}
+**Usage:** \<pathRandom:PathID>{Rand1;;Rand2;;Rand3...}
 
 ### \<pathReplace>  
 If the user has the Path Key specifies in the SubTag it will replace the first variable with the second variable and remove itself, else it will just remove itself.
 However if the SubTag is set to "Start" it will act as if the user has that key unless they have any other keys.
 When activated the tag will remove any keys the user may have to the path.  
-**Usage:** \<pathReplace:([\w| ]+?)>\{ReplaceThis;;WithThis}
+**Usage:** \<pathReplace:PathID>{ReplaceThis;;WithThis}
 
 ### \<pathReplaceRandom>  
 If the user has the Path Key specifies in the SubTag it will replace the first variable with one of the randomly chosen variables of the tag and then remove itself, else it will just remove itself.
 However if the SubTag is set to "Start" it will act as if the user has that key unless they have any other keys.
 When activated the tag will remove any keys the user may have to the path.  
-**Usage:** \<pathReplaceRandom:([\w| ]+?)>\{ReplaceThis;;WithThis;;OrThis...}
+**Usage:** \<pathReplaceRandom:PathID>{ReplaceThis;;WithThis;;OrThis...}
 
 ### \<clearAllPaths>  
 This tag will clear all active path keys a user has. Removes itself upon activation.  
@@ -190,11 +190,11 @@ This tag will clear all active path keys a user has. Removes itself upon activat
 
 ### \<removePath>  
 Removes a Path key with the SubTag as the name. Removes itself upon activation.  
-**Usage:** \<removePath:([\w| ]+?)>
+**Usage:** \<removePath:PathID>
 
 ### \<grantPath>  
 Grants a Path key with the SubTag as the name. Removes itself upon activation.  
-**Usage:** \<grantPath:([\w| ]+?)>
+**Usage:** \<grantPath:PathID>
 
 ### \<listKeys>  
 replaces itself with a list of all active keys the user has.  
@@ -206,7 +206,7 @@ Add's the user to the list of attempts when the tag is run. Will only work if th
 
 ### \<grantRole>  
 Grants the user the role specified in the Subtag upon activation. Replaces itself with "You have been granted the **RoleName** role".  
-**Usage:** \<grantRole:([\w| ]+?)>
+**Usage:** \<grantRole:Role Name>
 
 ### \<empty>  
 Replaces itself with nothing.  
@@ -215,12 +215,12 @@ Replaces itself with nothing.
 ### \<addPixels>  
 Adds the amount of pixels specified in the SubTag to the user's profile upon activation. Replaces itself with "You have been granted x pixels".
 Limit of 200 pixels, or 2000 with LimitTry Enabled. (Affected by Pixel multiplier)  
-**Usage:** \<addPixels:([\w| ]+?)>
+**Usage:** \<addPixels:PixelCount>
 
 ### \<removePixels>  
 Removes the amount of pixels specified in the SubTag from the user's profile upon activation. Replaces itself with "You have lost x pixels".
 Limit of 200 Pixels. (Affected by Pixel multiplier)  
-**Usage:** \<removePixels:([\w| ]+?)>
+**Usage:** \<removePixels:PixelCount>
 
 ### \<toCaps>  
 Sets the response to all caps.  
